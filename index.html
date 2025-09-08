@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Sisu Women Health — Can You Guess?</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <div class="header-left">
+        <div class="butterfly">🦋</div>
+        <div>
+          <h1 class="title">Sisu Women Health</h1>
+          <div class="tagline">Learn • Play • Share</div>
+        </div>
+      </div>
+      <button id="howBtn" class="how">How to Play</button>
+    </header>
+
+    <main>
+      <section id="setup" class="card">
+        <h2>Join the game (up to 10 players)</h2>
+        <div id="playerInputs" class="player-inputs"></div>
+        <div class="controls">
+          <button id="addPlayer" class="btn">+ Add Player</button>
+          <label>Timer (s): <input id="timerInput" type="number" min="5" max="120" value="30"></label>
+          <label>Rounds: <input id="roundsInput" type="number" min="1" max="50" value="3"></label>
+          <button id="startBtn" class="btn primary">Start Game</button>
+        </div>
+        <p class="note">Tip: Click a player's input to lock/unlock them during the game.</p>
+      </section>
+
+      <section id="game" class="card" style="display:none;">
+        <div class="top-row">
+          <div id="turnInfo" class="small-card"></div>
+          <div id="timerDisplay" class="small-card"></div>
+          <div class="small-card">
+            <button id="nextBtn" class="btn">Next Player</button>
+            <button id="resetBtn" class="btn">Reset</button>
+          </div>
+        </div>
+
+        <div class="content-row">
+          <div id="grid" class="grid card"></div>
+
+          <div class="qa card">
+            <div id="questionPanel">
+              <h2 id="questionText" class="question-large"></h2>
+              <div class="reveal-row">
+                <button id="revealBtn" class="btn primary">Reveal Answer</button>
+              </div>
+              <p id="answerText" class="answer" style="display:none;"></p>
+            </div>
+            <div id="noQuestion" class="muted">Pick a number to reveal a question.</div>
+            <div id="scoreboard" class="card small-card"></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="endScreen" class="card" style="display:none;">
+        <h2>Game Over</h2>
+        <div id="finalResults"></div>
+        <button id="playAgain" class="btn primary">Play Again</button>
+      </section>
+    </main>
+
+    <footer class="footer">Sisu Women Health – Can You Guess? • v1.0</footer>
+
+    <div id="howModal" class="modal" style="display:none;">
+      <div class="modal-content card">
+        <h3>How to Play</h3>
+        <ol>
+          <li>Enter nicknames (up to 10) and click Start Game.</li>
+          <li>Each player takes turns picking a number. The pool is shuffled each game.</li>
+          <li>Question appears in large font. Click Reveal Answer to show the answer (1s suspense).</li>
+          <li>Timer counts down each turn. If time runs out you forfeit the turn; 2 forfeits locks you until you rejoin.</li>
+          <li>Points are awarded on reveal. Top 5 players get Sisu badges: Diamond, Platinum, Sapphire, Ruby, Gold.</li>
+        </ol>
+        <button id="closeHow" class="btn">Close</button>
+      </div>
+    </div>
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>

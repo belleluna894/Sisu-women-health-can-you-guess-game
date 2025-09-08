@@ -1,0 +1,38 @@
+:root{
+  --bg1: #fbf6fc;
+  --bg2: #f6f2fb;
+  --card: #ffffff;
+  --accent: #b57aa3;
+  --accent-2: #f3c6e6;
+  --text: #2b1830;
+  --muted: #6b5b6b;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter, Arial, sans-serif;background:linear-gradient(180deg,var(--bg1),var(--bg2));color:var(--text)}
+.app{max-width:1100px;margin:20px auto;padding:12px}
+.header{display:flex;justify-content:space-between;align-items:center;padding:12px}
+.header-left{display:flex;align-items:center;gap:12px}
+.butterfly{font-size:34px}
+.title{margin:0;font-size:20px;color:var(--text)}
+.tagline{font-size:13px;color:var(--muted)}
+.how{background:transparent;border:1px solid transparent;padding:8px;border-radius:8px;cursor:pointer}
+.card{background:var(--card);padding:14px;border-radius:12px;box-shadow:0 6px 18px rgba(177,146,178,0.08);margin-bottom:12px}
+.small-card{padding:8px;border-radius:10px;background:var(--card);box-shadow:0 4px 10px rgba(0,0,0,0.04)}
+.controls{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:10px}
+.player-inputs input{display:block;padding:8px;margin:6px 0;width:240px;border-radius:8px;border:1px solid #ead6e9}
+.btn{padding:8px 12px;border-radius:8px;border:1px solid rgba(43,24,48,0.08);cursor:pointer;background:#fff}
+.primary{background:linear-gradient(90deg,#d89bc9,#f6c5e8);color:#3b1030;border:none}
+.note{color:var(--muted);font-size:13px;margin-top:8px}
+.top-row{display:flex;gap:12px;align-items:center;margin-bottom:12px}
+.content-row{display:flex;gap:12px;align-items:flex-start}
+.grid{width:640px;display:grid;grid-template-columns:repeat(10,1fr);gap:8px;max-height:520px;overflow:auto;padding:8px}
+.num{background:linear-gradient(180deg,#fde6f8,#e8f7f4);padding:10px;border-radius:8px;text-align:center;font-weight:700;cursor:pointer;border:1px solid rgba(0,0,0,0.04)}
+.num.used{opacity:0.45;background:#f0edf2;cursor:not-allowed;text-decoration:line-through}
+.qa{width:420px}
+.question-large{font-size:20px;color:#5b2b4a;margin:0 0 10px 0}
+.reveal-row{margin-bottom:8px}
+.answer{background:linear-gradient(90deg,#fff8fb,#f7fcfb);padding:10px;border-radius:8px;border:1px solid #eee}
+.muted{color:var(--muted);font-size:14px;margin-top:12px}
+.footer{text-align:center;padding:12px;color:var(--muted);margin-top:18px}
+.modal{position:fixed;left:0;top:0;width:100%;height:100%;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.35)}
+.modal-content{max-width:640px;background:var(--card);padding:18px;border-radius:12px}
